@@ -1,0 +1,129 @@
+.main7{
+    height: 50px;
+    max-width: 800px;
+    width: 100%;
+    
+    display: flex;
+    flex-direction: row;
+}
+
+.main71{
+    flex:2;
+   
+    display: flex;
+    margin:  2px;
+    justify-content: center;
+    align-items: center;
+}
+.main71 p{
+    font-size: 20px;
+    
+    display: flex;
+    margin: 0px;
+   
+}
+.main72{
+    flex:3;
+    
+    display: flex;
+    margin:  2px;
+    justify-content: start;
+    align-items: center;
+}
+.main72 p{
+    font-size: 15px;
+    color: #c1c4c6;
+    display: flex;
+    margin: 0px;
+   
+}
+
+.main73{
+    flex:0.2;
+    
+    display: flex;
+   
+    border-radius: 60px;
+    justify-content: end;
+    align-items: center;
+}
+.main73 p{
+    font-size: 15px;
+    color: #c1c4c6;
+    display: flex;
+    margin: 0px;
+   
+}
+
+.main74{
+    flex:7;
+    
+    display: flex;
+    margin:  2px;
+    flex-direction: row;
+}
+.main741{
+    flex:1;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+
+}
+.main741 p{
+    margin: 0px;
+    display: flex;
+
+}
+
+.main742{
+    flex:0.1;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.main742 p{
+    margin: 0px;
+    display: flex;
+
+}
+.main743{
+    flex:1;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.main743 p{
+    margin: 0px;
+    display: flex;
+
+}
+.main744{
+    flex:0.1;
+    
+    display: flex;
+  justify-content: center;
+    align-items: center;
+
+}
+.main744 p{
+    margin: 0px;
+    display: flex;
+}
+.main745{
+    flex:1;
+    
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+}
+.main744 p{
+    margin: 0px;
+    display: flex;
+}
